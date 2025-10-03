@@ -25,6 +25,10 @@ int main(int argc, char *argv[]) {
     break;
   case '/':
     // FIXME: handle division by zero here!
+    if (rhs == 0) {
+    	(void)printf("Error: division by zero\n");
+    	return EXIT_SUCCESS;
+    }
     result = lhs / rhs;
     break;
     
